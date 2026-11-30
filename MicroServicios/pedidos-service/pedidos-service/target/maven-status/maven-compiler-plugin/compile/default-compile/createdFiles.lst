@@ -1,0 +1,7 @@
+com\adso\microservicios\pedidos_service\client\ProductoClient.class
+com\adso\microservicios\pedidos_service\controller\ViewController.class
+com\adso\microservicios\pedidos_service\model\Pedido.class
+com\adso\microservicios\pedidos_service\controller\PedidoController.class
+com\adso\microservicios\pedidos_service\repository\PedidoRepository.class
+com\adso\microservicios\pedidos_service\dto\ProductoDTO.class
+com\adso\microservicios\pedidos_service\PedidosServiceApplication.class
